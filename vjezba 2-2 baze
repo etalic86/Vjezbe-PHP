@@ -1,0 +1,6 @@
+ALTER TABLE users
+    ADD COLUMN email VARCHAR(100) NOT NULL,
+    ADD COLUMN phone VARCHAR(30) NULL,
+    CHANGE COLUMN firstname name VARCHAR(100) NOT NULL,
+    MODIFY COLUMN lastname VARCHAR(100) NOT NULL,
+    ADD CONSTRAINT uq_users_email UNIQUE (email);
